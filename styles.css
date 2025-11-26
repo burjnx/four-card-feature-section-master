@@ -130,7 +130,7 @@ h2 {
     grid-template-columns: 1fr;
   }
 }
-@media (min-width: 747px) and (max-width: 1023px) {
+@media (min-width: 747px) and (max-width: 1103px) {
   .four-section-container {
     grid-template-columns: 1fr 1fr;
   }
